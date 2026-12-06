@@ -2,21 +2,31 @@
 
 Welcome to **Wild Rift Codex**! This is a 100% free, offline-first Android companion app built for *League of Legends: Wild Rift* (**Patch 7.3g**) players who want instant matchup buildcraft, full ability & combo breakdowns, and exact weapon/rune math—with zero ads, zero paywalls, and zero runtime network dependency.
 
-- **Latest Android APK (`v0.0.2.004`):** [`WildRiftCodex-v0.0.2.004.apk`](apk/WildRiftCodex-v0.0.2.004.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest)
+- **Latest Android APK (`v0.0.2.005`):** [`WildRiftCodex-v0.0.2.005.apk`](apk/WildRiftCodex-v0.0.2.005.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest)
 - **Source Code & CI Repository:** [foxstrodon-prog/WildRiftCodex](https://github.com/foxstrodon-prog/WildRiftCodex)
 
 ---
 
-### 🚀 What's New in Version 0.0.2.004 (Build #5)
+### 🚀 What's New in Version 0.0.2.005 (Build #6)
 
-🛡️ **Hardened In-App Updater, Release Signing & Ecosystem Governance**
-- **Download Integrity & Redirect Hardening:** Added strict downloaded APK byte-size verification (`fileSizeBytes` mismatch guard) alongside `applicationId` and SHA-256 signing certificate validation before launching the Android Package Installer, plus explicit HTTPS redirect handling.
-- **Expanded Updater Test Coverage:** Added unit tests covering HTTPS-only download enforcement, empty-repo `404 -> []` `UP_TO_DATE` handling, `ETag` `304` conditional caching, `403`/`429` GitHub rate-limit errors, and size-validation safeguards.
-- **Flexible Keystore & Dual-Repo Release Sync:** Added optional `keystore.properties` release signing support (cleanly preserving `~/.android/debug.keystore` compatibility for seamless in-place upgrades from `v0.0.2.002`/`v0.0.2.003`) and 1:1 `GPReadme.md` ↔ `WildRiftCodexAPK/Readme.md` automated draft/publish release syncing.
+⌚ **Dual Phone & Wear OS Smartwatch Adaptive UX + Tactical Build Deck Overhaul**
+- **Single-APK Native Wear OS Smartwatch Support:** Added Watch/round-screen adaptive layouts (`LocalDeviceInfo`), physical rotating bezel/crown scrolling (`rotaryScroll`) across champion lists, pickers, and guides, and fixed the 1-character Wear OS search IME focus bug using `TextFieldState` + `adjustNothing`.
+- **One-Glance Watch Build & Runes Card:** Displays the full 6-item matchup build (`3×2`) or 12-item pre-match shop queue (`4×3`, Slot 2 T3 Boots) plus all 5 `RuneIcon`s on a single round watch screen with tap-to-read item/rune readout pills, swipe-to-dismiss protection, and bezel-scrollable full name checklists & coaching below.
+- **Inverted 3-Tier Phone Champion Screen:** Moves **Side-by-Side Opponent Pickers** (`vs Lane` & `Fed Enemy` with role-filtered search sheets) and the **Swipeable `HorizontalPager` Build Deck (`B1–E3`)** above the fold, followed by **Matchup Coaching + Build Stats**, and a collapsible **Champion Kit & Combo Refresher** at the bottom.
+- **Dynamic `★ RECOMMENDED` Pager & Rune Icons Everywhere:** Removed the static `"Auto"` tab—builds `B1–E3` always render immediately, auto-animate to the engine's `★ RECOMMENDED` pick on matchup change, and display both **Weapon Icons + Names** and **Rune Icons + Names** with tap-to-inspect Patch `7.3g` detail sheets.
 
 ---
 
 ### 📦 Recent Patch History
+
+#### Version 0.0.2.004 (Build #5)
+
+🛡️ **Hardened In-App Updater, Release Signing & Ecosystem Governance**
+- **Download Integrity & Redirect Hardening:** Added strict downloaded APK byte-size verification (`fileSizeBytes` mismatch guard) alongside `applicationId` and SHA-256 signing certificate validation before launching the Android Package Installer, plus explicit HTTPS redirect handling.
+- **Expanded Updater Test Coverage:** Added unit tests covering HTTPS-only download enforcement, empty-repo `404 -> []` `UP_TO_DATE` handling, `ETag` `304` conditional caching, `403`/`429` GitHub rate-limit errors, and size-validation safeguards.
+- **Flexible Keystore & Dual-Repo Release Sync:** Added optional `keystore.properties` release signing support (cleanly preserving `~/.android/debug.keystore` compatibility for seamless in-place upgrades) and 1:1 `GPReadme.md` ↔ `WildRiftCodexAPK/Readme.md` automated draft/publish release syncing.
+
+---
 
 #### Version 0.0.2.003 (Build #4)
 
@@ -39,9 +49,9 @@ Welcome to **Wild Rift Codex**! This is a 100% free, offline-first Android compa
 
 ## Installation & Updating
 
-1. Download the latest `.apk` from [**Releases**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest) (or from the [`apk/`](apk/) folder above) onto your Android device (`Android 8.0+`).
-2. Open the `.apk` to install **Wild Rift Codex `v0.0.2.004`**.
-3. For all future updates (`v0.0.2.005+`), simply open the app and tap the **New Update Available** banner (or go to **Menu → About → Check for Updates**) to download and upgrade in-place without losing your pinned champions!
+1. Download the latest `.apk` from [**Releases**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest) (or from the [`apk/`](apk/) folder above) onto your Android device (`Android 8.0+` / Wear OS).
+2. Open the `.apk` to install **Wild Rift Codex `v0.0.2.005`**.
+3. For all future updates (`v0.0.2.006+`), simply open the app and tap the **New Update Available** banner (or go to **Menu → About → Check for Updates**) to download and upgrade in-place without losing your pinned champions!
 
 ---
 
