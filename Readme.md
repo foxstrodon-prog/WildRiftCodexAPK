@@ -2,23 +2,33 @@
 
 Welcome to **Wild Rift Codex**! This is a 100% free, offline-first Android companion app built for *League of Legends: Wild Rift* (**Patch 7.3g**) players who want instant matchup buildcraft, full ability & combo breakdowns, and exact weapon/rune math—with zero ads, zero paywalls, and zero runtime network dependency.
 
-- **Latest Android APK (`v0.0.2.007`):** [`WildRiftCodex-v0.0.2.007.apk`](apk/WildRiftCodex-v0.0.2.007.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest)
+- **Latest Android APK (`v0.0.2.008`):** [`WildRiftCodex-v0.0.2.008.apk`](apk/WildRiftCodex-v0.0.2.008.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest)
 - **Source Code & CI Repository:** [foxstrodon-prog/WildRiftCodex](https://github.com/foxstrodon-prog/WildRiftCodex)
 
 ---
 
-### 🚀 What's New in Version 0.0.2.007 (Build #8)
+### 🚀 What's New in Version 0.0.2.008 (Build #9)
 
-🛡️ **Red-Team Audit Remediation, Combat Curve Telemetry & 82,944-Simulation Parity**
-- **5-Second Skirmish DPS, Lv15 EHP & Scaled Efficiency Parity:** Added 1:1 Excel ↔ JS ↔ Kotlin combat math across [`BuildStatsCalculator`](app/src/main/kotlin/com/tanne/wrcodex/engine/BuildStatsCalculator.kt), the Excel workbook, and the fleet optimizer—surfacing **5s Skirmish Damage**, **Phys/Mag EHP** (with Lifeline/Rookern/Stoneplate/GA shields), **10-Min Spike Gold**, **Base vs Scaled Gold Efficiency %**, **CDR %** (including `Legend: Haste`), **% Pen / Flat Pen**, and **Perseverance** Tenacity directly on Phone and Wear OS build cards.
-- **Live Matchup Counter Alerts & Lab Re-Route Badges:** Added [`CounterAlertEvaluator`](app/src/main/kotlin/com/tanne/wrcodex/engine/CounterAlertEvaluator.kt) to flag knockup-only Tenacity boot traps, missing Grievous Wounds vs high-heal threats, missing Anti-Shield vs shield kits (exempting innate shield-breakers), and 0% Pen vs frontline drafts—plus amber `⇄ RE-ROUTE` badges when an Experimental lab sheet recommends pivoting back to a standard build.
-- **Hardened Post-Swap Engine & Legal 12-Item Shop Queues:** Fixed bold-markdown swap extraction, per-build `B1/B2/B3` helper resolution, `E#`→`B#` experimental directive mapping, duplicate/`L1–L7` lock guards, `Gnar`/`Jayce`/`Urgot` melee `Sterak's Gage` legality, and damage/legality-aware 12-box pre-match shop queues (`get12ItemLoadout`).
-- **Upgraded Weapon Omnibus Telemetry (`Item_Legend` & Reference Screen):** Added deterministic passive stat scaling (`Spear of Shojin`, `Titanic Hydra`, `Malignance`, `Imperial Mandate`, `Zeke's Convergence`), `5s Proc` benchmarks, and color-coded `mathAuditTag` badges (`⚡ Stat Gem`, `🛡 Counter Staple`, `★ High-Eff Core`, `⚙ Proc-Driven`) with expanded search across stats and counter tags.
-- **Gate `M10` Fleet Verification:** Verified all `144` champions, `109` weapons, `864` base builds, and `41,472` primary (`82,944` `B1/B2/B3+Exp`) post-swap simulations with `0` lock conflicts, `0` duplicate items, and `0` dead-stat failures.
+⚔️ **112-Weapon Patch 7.3g Modernization, Bootless Yuumi, Exact Archetype Combat Parity & Support/Role Safety**
+- **112-Weapon Omnibus & Patch 7.3g Marksman/Enchanter Arsenal:** Added **`Yun Tal Wildarrows`**, **`Hexoptics C44`**, **`Fiendhunter Bolts`**, and **`Diadem of Songs`** with bundled `64×64` icons, `144 FOR` / `144 AGAINST` omnibus sheets, and Patch 7.3g stats (`50 AD` `Stormrazor`, `40% AS` `Rapid Firecannon` & `Runaan's Hurricane`, `2900g` `Statikk Shiv`, `9%` H&S Power `Diadem`).
+- **1:1 Archetype Combat Math (`Row 18/34` ↔ JS ↔ Kotlin):** Upgraded [`BuildStatsCalculator`](app/src/main/kotlin/com/tanne/wrcodex/engine/BuildStatsCalculator.kt) and `kit_facts.json` with champion AA-uptime weights (`1.00 / 0.70 / 0.55 / 0.30`), true-damage mitigation bypass, ranged `0.65×` melee-proc weighting, exact Yasuo/Yone/Tryndamere/Senna crit & IE multipliers, `Yun Tal` `+25%` stacked crit, `Guardian Angel` `+350` EHP buffer, `Amaranth's Twinguard` bonus-only resist scaling, and `Death's Dance` melee/ranged stagger parity.
+- **Bootless Yuumi (`BOOTS == 0`) & Support Diversity:** Enforced 0-boot `6`-item buildcraft and `12`-box pre-match shop queues (`get12ItemLoadout`) for Yuumi across `.md`, Excel, JS, and [`BuildPermutationEngine`](app/src/main/kotlin/com/tanne/wrcodex/engine/BuildPermutationEngine.kt), de-cloned enchanter cores (`Echoes of Helia`, `Diadem of Songs`, `Staff`), added `WARMOG_HP_GATE` (`≥1,200` bonus HP on Soraka), and enforced `Tryndamere` `50%` crit & `Jayce` ranged `Sterak's Gage` bans.
+- **Role-Routing & Jungle Safety Alerts:** Upgraded [`CounterAlertEvaluator`](app/src/main/kotlin/com/tanne/wrcodex/engine/CounterAlertEvaluator.kt) with `OFF_ROLE_NO_QUEST` warnings across all `22` off-role Support-matrix presets, `SMITE_QUEST_PENALTY` (`Smite + L7`), and `SMITE_SECOND_WIND` alerts—plus repaired `Kit_Abilities_Spells` Jungler spell inheritance (`Flash + Smite`) and `S3` post-swap lock checks across all `6` `.xlsx` workbooks.
 
 ---
 
 ### 📦 Recent Patch History
+
+#### Version 0.0.2.007 (Build #8)
+
+🛡️ **Red-Team Audit Remediation, Combat Curve Telemetry & 82,944-Simulation Parity**
+- **5-Second Skirmish DPS, Lv15 EHP & Scaled Efficiency Parity:** Added 1:1 Excel ↔ JS ↔ Kotlin combat math across [`BuildStatsCalculator`](app/src/main/kotlin/com/tanne/wrcodex/engine/BuildStatsCalculator.kt), the Excel workbook, and the fleet optimizer—surfacing **5s Skirmish Damage**, **Phys/Mag EHP** (with Lifeline/Rookern/Stoneplate/GA shields), **10-Min Spike Gold**, **Base vs Scaled Gold Efficiency %**, **CDR %** (including `Legend: Haste`), **% Pen / Flat Pen**, and **Perseverance** Tenacity directly on Phone and Wear OS build cards.
+- **Live Matchup Counter Alerts & Lab Re-Route Badges:** Added [`CounterAlertEvaluator`](app/src/main/kotlin/com/tanne/wrcodex/engine/CounterAlertEvaluator.kt) to flag knockup-only Tenacity boot traps, missing Grievous Wounds vs high-heal threats, missing Anti-Shield vs shield kits (exempting innate shield-breakers), and 0% Pen vs frontline drafts—plus amber `⇄ RE-ROUTE` badges when an Experimental lab sheet recommends pivoting back to a standard build.
+- **Hardened Post-Swap Engine & Legal 12-Item Shop Queues:** Fixed bold-markdown swap extraction, per-build `B1/B2/B3` helper resolution, `E#`→`B#` experimental directive mapping, duplicate/`L1–L7` lock guards, `Gnar`/`Urgot` melee `Sterak's Gage` legality, and damage/legality-aware 12-box pre-match shop queues (`get12ItemLoadout`).
+- **Upgraded Weapon Omnibus Telemetry (`Item_Legend` & Reference Screen):** Added deterministic passive stat scaling (`Spear of Shojin`, `Titanic Hydra`, `Malignance`, `Imperial Mandate`, `Zeke's Convergence`), `5s Proc` benchmarks, and color-coded `mathAuditTag` badges (`⚡ Stat Gem`, `🛡 Counter Staple`, `★ High-Eff Core`, `⚙ Proc-Driven`) with expanded search across stats and counter tags.
+- **Gate `M10` Fleet Verification:** Verified all `144` champions, `109` weapons, `864` base builds, and `41,472` primary (`82,944` `B1/B2/B3+Exp`) post-swap simulations with `0` lock conflicts, `0` duplicate items, and `0` dead-stat failures.
+
+---
 
 #### Version 0.0.2.006 (Build #7)
 
@@ -49,20 +59,11 @@ Welcome to **Wild Rift Codex**! This is a 100% free, offline-first Android compa
 
 ---
 
-#### Version 0.0.2.003 (Build #4)
-
-🔄 **Direct In-App GitHub Auto-Updater**
-- **Seamless In-App Updates (`foxstrodon-prog/WildRiftCodexAPK`):** Automatically checks this public release repository on launch for newer signed `.apk` builds—using `ETag` conditional caching (`HTTP 304`) to stay fast and avoid GitHub API rate limits.
-- **One-Tap Download & Verified Install:** Added a home-screen **Update Banner**, a **Patch Notes & Progress Modal**, and a manual **Check for Updates** card under **Reference & Omnibus → About**.
-- **SHA-256 Certificate & Package Guard:** Downloaded update packages are verified against the installed app's `applicationId` and SHA-256 signing certificate before launching the Android Package Installer, with automatic startup cleanup of obsolete `.apk` files.
-
----
-
 ## Installation & Updating
 
 1. Download the latest `.apk` from [**Releases**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest) (or from the [`apk/`](apk/) folder above) onto your Android device (`Android 8.0+` / Wear OS).
-2. Open the `.apk` to install **Wild Rift Codex `v0.0.2.007`**.
-3. For all future updates (`v0.0.2.008+`), simply open the app and tap the **New Update Available** banner (or go to **Menu → About → Check for Updates**) to download and upgrade in-place without losing your pinned champions!
+2. Open the `.apk` to install **Wild Rift Codex `v0.0.2.008`**.
+3. For all future updates (`v0.0.2.009+`), simply open the app and tap the **New Update Available** banner (or go to **Menu → About → Check for Updates**) to download and upgrade in-place without losing your pinned champions!
 
 ---
 
