@@ -2,12 +2,17 @@
 
 Welcome to **Wild Rift Codex**! This is a 100% free, offline-first Android companion app built for *League of Legends: Wild Rift* (**Patch 7.3g**) players who want instant matchup buildcraft, full ability & combo breakdowns, and exact weapon/rune math—with zero ads, zero paywalls, and zero runtime network dependency.
 
-- **Latest Android APK (`v0.0.2.008`):** [`WildRiftCodex-v0.0.2.008.apk`](apk/WildRiftCodex-v0.0.2.008.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest)
-- **Source Code & CI Repository:** [foxstrodon-prog/WildRiftCodex](https://github.com/foxstrodon-prog/WildRiftCodex)
+- **Latest Android APK (`v0.0.2.009`):** [WildRiftCodex-direct-v0.0.2.009.apk](apk/WildRiftCodex-direct-v0.0.2.009.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest)
 
 ---
 
-### 🚀 What's New in Version 0.0.2.008 (Build #9)
+### 🚀 What's New in Version 0.0.2.009 (Build #10)
+
+- Added an in-app Patch Notes viewer inside the Reference screen.
+- Bundled offline release history so version notes load without internet access.
+- Formatted headings and bulleted patch entries for easy mobile reading.
+
+#### Version 0.0.2.008 (Build #9)
 
 ⚔️ **112-Weapon Patch 7.3g Modernization, Bootless Yuumi, Exact Archetype Combat Parity & Support/Role Safety**
 - **112-Weapon Omnibus & Patch 7.3g Marksman/Enchanter Arsenal:** Added **`Yun Tal Wildarrows`**, **`Hexoptics C44`**, **`Fiendhunter Bolts`**, and **`Diadem of Songs`** with bundled `64×64` icons, `144 FOR` / `144 AGAINST` omnibus sheets, and Patch 7.3g stats (`50 AD` `Stormrazor`, `40% AS` `Rapid Firecannon` & `Runaan's Hurricane`, `2900g` `Statikk Shiv`, `9%` H&S Power `Diadem`).
