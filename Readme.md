@@ -2,11 +2,22 @@
 
 Welcome to **Wild Rift Codex**! This is a 100% free, offline-first Android companion app built for *League of Legends: Wild Rift* (**Patch 7.3g**) players who want instant matchup buildcraft, full ability & combo breakdowns, and exact weapon/rune math—with zero ads, zero paywalls, and zero runtime network dependency.
 
-- **Latest Android APK (`v0.0.2.009`):** [WildRiftCodex-direct-v0.0.2.009.apk](apk/WildRiftCodex-direct-v0.0.2.009.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest)
+- **Latest Android APK (`v0.0.2.010`):** [WildRiftCodex-direct-v0.0.2.010.apk](apk/WildRiftCodex-direct-v0.0.2.010.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest)
 
 ---
 
-### 🚀 What's New in Version 0.0.2.009 (Build #10)
+### 🚀 What's New in Version 0.0.2.010 (Build #11)
+
+- Added Starting Items and "Don't start" traps to every build card, plus Watch summaries.
+- Added Item Component gold/effects and early Hold-GW alerts for late anti-heal slots.
+- Added Early-Level Skill Variants (Lv1-4 openers) with matchup recommendations.
+- Added Baron/Dragon Jungle Routes across all 144 champions with off-role B1-B3 Jungle Picks and Smite mode previews.
+
+---
+
+### 📦 Recent Patch History
+
+#### Version 0.0.2.009 (Build #10)
 
 - Added an in-app Patch Notes viewer inside the Reference screen.
 - Bundled offline release history so version notes load without internet access.
@@ -19,10 +30,6 @@ Welcome to **Wild Rift Codex**! This is a 100% free, offline-first Android compa
 - **1:1 Archetype Combat Math (`Row 18/34` ↔ JS ↔ Kotlin):** Upgraded [`BuildStatsCalculator`](app/src/main/kotlin/com/tanne/wrcodex/engine/BuildStatsCalculator.kt) and `kit_facts.json` with champion AA-uptime weights (`1.00 / 0.70 / 0.55 / 0.30`), true-damage mitigation bypass, ranged `0.65×` melee-proc weighting, exact Yasuo/Yone/Tryndamere/Senna crit & IE multipliers, `Yun Tal` `+25%` stacked crit, `Guardian Angel` `+350` EHP buffer, `Amaranth's Twinguard` bonus-only resist scaling, and `Death's Dance` melee/ranged stagger parity.
 - **Bootless Yuumi (`BOOTS == 0`) & Support Diversity:** Enforced 0-boot `6`-item buildcraft and `12`-box pre-match shop queues (`get12ItemLoadout`) for Yuumi across `.md`, Excel, JS, and [`BuildPermutationEngine`](app/src/main/kotlin/com/tanne/wrcodex/engine/BuildPermutationEngine.kt), de-cloned enchanter cores (`Echoes of Helia`, `Diadem of Songs`, `Staff`), added `WARMOG_HP_GATE` (`≥1,200` bonus HP on Soraka), and enforced `Tryndamere` `50%` crit & `Jayce` ranged `Sterak's Gage` bans.
 - **Role-Routing & Jungle Safety Alerts:** Upgraded [`CounterAlertEvaluator`](app/src/main/kotlin/com/tanne/wrcodex/engine/CounterAlertEvaluator.kt) with `OFF_ROLE_NO_QUEST` warnings across all `22` off-role Support-matrix presets, `SMITE_QUEST_PENALTY` (`Smite + L7`), and `SMITE_SECOND_WIND` alerts—plus repaired `Kit_Abilities_Spells` Jungler spell inheritance (`Flash + Smite`) and `S3` post-swap lock checks across all `6` `.xlsx` workbooks.
-
----
-
-### 📦 Recent Patch History
 
 #### Version 0.0.2.007 (Build #8)
 
@@ -67,8 +74,8 @@ Welcome to **Wild Rift Codex**! This is a 100% free, offline-first Android compa
 ## Installation & Updating
 
 1. Download the latest `.apk` from [**Releases**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest) (or from the [`apk/`](apk/) folder above) onto your Android device (`Android 8.0+` / Wear OS).
-2. Open the `.apk` to install **Wild Rift Codex `v0.0.2.009`**.
-3. For all future updates (`v0.0.2.010+`), simply open the app and tap the **New Update Available** banner (or go to **Menu → About → Check for Updates**) to download and upgrade in-place without losing your pinned champions!
+2. Open the `.apk` to install **Wild Rift Codex `v0.0.2.010`**.
+3. For all future updates (`v0.0.2.011+`), simply open the app and tap the **New Update Available** banner (or go to **Menu → About → Check for Updates**) to download and upgrade in-place without losing your pinned champions!
 
 ---
 
