@@ -67,8 +67,8 @@ Welcome to **Wild Rift Codex**! This is a 100% free, offline-first Android compa
 ## Installation & Updating
 
 1. Download the latest `.apk` from [**Releases**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest) (or from the [`apk/`](apk/) folder above) onto your Android device (`Android 8.0+` / Wear OS).
-2. Open the `.apk` to install **Wild Rift Codex `v0.0.2.008`**.
-3. For all future updates (`v0.0.2.009+`), simply open the app and tap the **New Update Available** banner (or go to **Menu → About → Check for Updates**) to download and upgrade in-place without losing your pinned champions!
+2. Open the `.apk` to install **Wild Rift Codex `v0.0.2.009`**.
+3. For all future updates (`v0.0.2.010+`), simply open the app and tap the **New Update Available** banner (or go to **Menu → About → Check for Updates**) to download and upgrade in-place without losing your pinned champions!
 
 ---
 
