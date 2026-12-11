@@ -2,20 +2,27 @@
 
 Welcome to **Wild Rift Codex**! This is a 100% free, offline-first Android companion app built for *League of Legends: Wild Rift* (**Patch 7.3g**) players who want instant matchup buildcraft, full ability & combo breakdowns, and exact weapon/rune math—with zero ads, zero paywalls, and zero runtime network dependency.
 
-- **Latest Android APK (`v0.0.2.010`):** [WildRiftCodex-direct-v0.0.2.010.apk](apk/WildRiftCodex-direct-v0.0.2.010.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest)
+- **Latest Android APK (`v0.0.2.011`):** [WildRiftCodex-direct-v0.0.2.011.apk](apk/WildRiftCodex-direct-v0.0.2.011.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest)
 
 ---
 
-### 🚀 What's New in Version 0.0.2.010 (Build #11)
+### 🚀 What's New in Version 0.0.2.011 (Build #12)
+
+- Expanded accessibility hit targets across Watch and Phone controls and badges.
+- Improved offline asset loading, cache efficiency, and lifecycle-aware screen state updates.
+- Refined Reference Omnibus navigation, build deck sheets, and Wear OS watch layout ergonomics.
+- Hardened local download storage verification and backup exclusion rules.
+
+---
+
+### 📦 Recent Patch History
+
+#### Version 0.0.2.010 (Build #11)
 
 - Added Starting Items and "Don't start" traps to every build card, plus Watch summaries.
 - Added Item Component gold/effects and early Hold-GW alerts for late anti-heal slots.
 - Added Early-Level Skill Variants (Lv1-4 openers) with matchup recommendations.
 - Added Baron/Dragon Jungle Routes across all 144 champions with off-role B1-B3 Jungle Picks and Smite mode previews.
-
----
-
-### 📦 Recent Patch History
 
 #### Version 0.0.2.009 (Build #10)
 
@@ -74,8 +81,8 @@ Welcome to **Wild Rift Codex**! This is a 100% free, offline-first Android compa
 ## Installation & Updating
 
 1. Download the latest `.apk` from [**Releases**](https://github.com/foxstrodon-prog/WildRiftCodexAPK/releases/latest) (or from the [`apk/`](apk/) folder above) onto your Android device (`Android 8.0+` / Wear OS).
-2. Open the `.apk` to install **Wild Rift Codex `v0.0.2.010`**.
-3. For all future updates (`v0.0.2.011+`), simply open the app and tap the **New Update Available** banner (or go to **Menu → About → Check for Updates**) to download and upgrade in-place without losing your pinned champions!
+2. Open the `.apk` to install **Wild Rift Codex `v0.0.2.011`**.
+3. For all future updates (`v0.0.2.012+`), simply open the app and tap the **New Update Available** banner (or go to **Menu → About → Check for Updates**) to download and upgrade in-place without losing your pinned champions!
 
 ---
 
